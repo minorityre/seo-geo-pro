@@ -120,6 +120,8 @@ Record whether evidence is initial HTML, a rendered DOM capture or indexed HTML.
 
 ## Gate 4: Technical Recommendations
 
+For a release decision compare actual behavior with [the migration and launch criteria](technical-operations.md#migrations-and-releases). Recheck affected and unaffected examples. For a traffic incident verify the correction, recrawl and outcome separately.
+
 Before closing a technical recommendation:
 
 - Evidence is concrete.

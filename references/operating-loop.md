@@ -22,6 +22,8 @@ Store raw exports/capture references so an important decision can be reproduced.
 
 ## 2. Reconcile Search and Business Data
 
+For comparable cohort exports use [the offline comparison](offline-checks.md#search-performance). For an active loss follow [incident diagnosis](technical-operations.md#traffic-loss-and-attribution). For projected business value apply [resource allocation](project-direction.md#4-allocate-scarce-resources).
+
 Before ranking opportunities:
 
 1. Confirm that the conversion event fires on the intended success state. Define its denominator and qualified outcome; a CTA click is not automatically a signup or qualified lead. Separate events, users, sessions, transactions and revenue.

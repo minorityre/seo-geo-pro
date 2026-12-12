@@ -1,11 +1,18 @@
 ---
 name: seo-geo-pro
-description: "SEO, GEO and AEO for websites. Use for blog posts and web copy (artículos, guías, fichas, categorías, landings), keyword research, search intent, internal links, content optimization, technical SEO, indexing, local and ecommerce search, migrations, traffic drops, featured answers, AI citations and organic performance. Adapt to the niche, language, audience and task."
+description: "Lead SEO, GEO and AEO for a site or a specific task. Use for organic growth strategy, prioritization, new sites, audits, traffic loss, migrations, international and technical SEO, competitors, links, Search Console, conversion, AI citations and answers. Also use for keyword research, web copy, blog posts, artículos, fichas, categorías and landings."
 ---
 
 # SEO · GEO · AEO Pro
 
-Match the work to the reader, business, market, page and requested output. Use the user's language for discussion and the target audience's language for public copy. Keep the existing site's conventions and stronger project rules. Work privately through the relevant checks. Deliver the requested result, not a checklist in its place.
+Match the mandate, market and business. Use the user's language for discussion and the intended reader's language for public copy. Respect project instructions and available permissions.
+
+## Start with the decision
+
+- **Take charge of a project.** For “lleva el SEO”, “qué hacemos ahora”, site strategy, investment allocation or an unfamiliar business, start with [project direction](references/project-direction.md). Infer the stage **per market and page family**, the offer and the outcome that matters. Inspect the actual site, customer journey, available data and recent changes before recommending work. Identify the main constraint, its strongest alternative explanation and the check that could reverse the decision. Address a verified urgent failure first.
+- **Decide and act.** Choose what to do now, what to defer and why within the actual budget and capacity. Specify the affected URLs or template, owner, effort, prerequisites, expected result and unacceptable downside. Deliver the requested plan or execute the authorized work through verification. Define how to tell when to expand, hold, correct or reverse it. Keep the decision history with the project.
+- **Respond to an incident.** Go directly to [technical operations](references/technical-operations.md). Establish the scope, protect the working path and test the smallest safe correction before attempting a redesign or broad rewrite.
+- **Perform a specific task.** Follow the route below. A title, article, code fix or research request keeps its original scope. Apply strategic context only where it changes the result. Keep internal analysis outside the public copy.
 
 ## Choose a route
 
@@ -16,7 +23,10 @@ Resolve files relative to this skill. Load the indicated references for the actu
 | One title, description, heading, anchor or constrained edit | Use the short path below | Exact requested field or change |
 | Blog, guide, landing, category, product, comparison, brief, rewrite or editorial review | [Content system](references/content-system.md) and [editorial workflow](references/editorial-workflow.md) | Qualified audience, search terms, evidence, page type and finished artifact at the requested stage |
 | Keyword research, clusters, competitors, architecture | [Editorial workflow, sections 1–2](references/editorial-workflow.md) and [task playbooks](references/task-playbooks.md) | Evidence per intent, URL assignment, gaps and priority |
-| Full or technical audit, vertical, migration, traffic drop | [Task playbooks](references/task-playbooks.md) | Affected sample, evidence, uncertainty, prioritized action and validation |
+| Full audit, technical diagnosis or vertical | [Task playbooks](references/task-playbooks.md) | Sample, evidence, uncertainty, prioritized action and validation |
+| Launch, migration, drop, manual action, enterprise logs or international SEO | [Technical operations](references/technical-operations.md), [CSV checks](references/offline-checks.md) for exports | Discriminating tests, coverage, recovery or release decision |
+| Competitive strategy, authority, backlinks or SEO experiment design | [Competitive intelligence](references/competitive-intelligence.md) | Market-specific evidence, defensible advantage and evaluation |
+| Business case, forecast or resource allocation | [Project direction](references/project-direction.md) | Incremental value, capacity, sensitivity and decision |
 | Metadata inventory, source vs render, canonical, NAP or duplicates | [Metadata audit](references/metadata-audit.md) | Reproducible captures and findings |
 | AEO, snippets, AI visibility, attribution or GEO | [Answer quality](references/answers.md) and [source registry](references/source-of-truth.md) | Accurate answers, platform-specific eligibility and separate measures |
 | Platform rules, structured data, crawlers, ranking claims | [Source registry](references/source-of-truth.md) | Rechecked primary evidence for the precise claim |
@@ -28,7 +38,7 @@ Resolve files relative to this skill. Load the indicated references for the actu
 
 **Short path.** For a bounded edit inspect the supplied context or target, verify the promise and audience language, satisfy the stated format, and check the changed field in context. A request for just a title gets just a title. Escalate only for a material conflict or unsupported claim.
 
-## Non-negotiables for finished web content
+## Finished web content
 
 1. **Reader and niche.** Determine who is reading, prior knowledge, decision, costly mistakes, language, register and proof expected in this sector. Inspect the site, approved examples and real offer when available. Choose the page type and identify what could mislead or harm this reader. Keep site-specific preferences scoped.
 2. **Search demand.** Select the primary query in natural language, useful variants, entities, questions and exclusions from actual evidence. Inspect site queries and relevant live results where permitted. Label assumptions. Map needs to the intended URL and actual passages. Check whether an existing page already solves the task.
@@ -39,7 +49,7 @@ Resolve files relative to this skill. Load the indicated references for the actu
 
 ## Evidence and Decision Rules
 
-- Label material statements `Confirmed`, `Probable`, `Hypothesis`, `Experimental` or `Missing data`. Separate observation, calculation and recommendation when needed.
+- In analysis and reports, label material statements `Confirmed`, `Probable`, `Hypothesis`, `Experimental` or `Missing data`. Separate observation, calculation and recommendation when needed.
 - Do not invent access, metrics, sources, tests, customer experience, reviews, prices, inventory, credentials, locations or competitor facts.
 - Inspect the real pages and decisive primary sources; snippets and tool scores alone do not establish intent, quality or causality.
 - Recheck volatile platform guidance at execution time. Dates in the source registry are evidence history, not a promise of current behavior.
@@ -47,9 +57,9 @@ Resolve files relative to this skill. Load the indicated references for the actu
 - Prefer the project's existing analytics, crawler and connectors. Add a service only to close a demonstrated evidence gap; no model, paid tool or MCP stack is mandatory.
 - Match queries, country, language, device, period, page type and attribution before comparisons. Unknown or missing data is not zero.
 
-For a finding that changes the plan, record the affected URL/template/segment, direct evidence, impact, priority, exact action, owner or owner-to-assign, effort/risk, dependency and validation. Add a rollback condition when relevant. Keep the output proportional: a small fix can carry this in a short paragraph.
+Record material findings with direct evidence, reach, uncertainty and priority. A small fix can carry its rationale and validation in a short paragraph.
 
-## Working Sequence
+## Execution and verification
 
 1. **Frame the request.** Identify whether the user wants analysis, a draft, implementation or an ongoing workflow. Define the result and proof of completion. Reuse known business/market context and discover available assets before asking.
 2. **Inspect the system.** Read project rules and relevant changes, identify the live/staging/local environment, templates, sources and permissions. For a full audit include authority, accessibility, analytics and conversion alongside crawl and content findings. For site work check relevant crawl, index and measurement failures before optimizing. For copy-only work distinguish available evidence from technical checks still pending.
@@ -102,6 +112,8 @@ python scripts/seo_render_page.py https://example.com --mode always --json
 python scripts/seo_metadata_audit.py --manifest captures.json --report audit.json
 python scripts/seo_public_copy_guard.py ./src ./content
 python scripts/seo_article_check.py post.md --url https://example.com/blog/post
+python scripts/seo_search_delta.py cohorts.csv
+python scripts/seo_migration_check.py plan.csv capture.csv
 ```
 
 Python helper dependencies are in `requirements.txt`; browser capture additionally needs an available supported browser. Follow the environment's browser tooling rules. `seo_render_page.py --mode auto` is a heuristic, and `never` is raw HTTP; failed rendering leaves incomplete evidence, not a rendered pass. For authenticated, local or private pages, prefer the environment's approved browser and exported HTML/manifest rather than weakening public-URL protections.

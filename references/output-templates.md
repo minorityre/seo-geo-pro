@@ -4,6 +4,7 @@ Use these templates to deliver clear and actionable work.
 
 ## Contents
 
+- Project decision
 - Quick diagnosis
 - Complete audit
 - Page and growth brief
@@ -16,6 +17,18 @@ Use these templates to deliver clear and actionable work.
 - Product organic-growth roadmap
 - Migration plan
 - Executive reporting
+
+## Project Decision
+
+Use for a broad mandate. Include only fields that affect the decision.
+
+| Stage and affected cohort | Objective and constraint | Baseline and evidence gaps | Primary bottleneck | Rival explanation and test |
+|---|---|---|---|---|
+
+| Action now or deferred | Incremental value and assumptions | Effort, capacity and owner | Acceptance test | Guardrail, stop or expansion trigger |
+|---|---|---|---|---|
+
+End with the work completed, actual verification, remaining uncertainty and next decision date or observable event.
 
 ## Quick Diagnosis
 
@@ -342,10 +355,12 @@ Intent:
 - Indexation:
 
 ## Mapping
-| Source URL | Destination URL | Type | Reason | Priority | Validation |
+| Source URL | Destination URL | Type | Reason | Priority | Observed first response and final state |
 |---|---|---|---|---|---|
 
 ## Pre-Launch
+- Coverage by URL and business value, untested segments:
+- Release decision, blockers and owner:
 - Staging crawl:
 - Robots:
 - Noindex:
@@ -358,7 +373,7 @@ Intent:
 - Analytics:
 
 ## Launch
-- 301s:
+- Permanent moves (301/308), unchanged routes and retirements:
 - Sitemaps:
 - GSC/BWT:
 - Tracking:

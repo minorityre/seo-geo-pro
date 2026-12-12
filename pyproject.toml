@@ -1,7 +1,7 @@
 [project]
 name = "seo-geo-pro"
-version = "4.0.0"
-description = "Unified SEO/GEO/AEO skill for evidence-based audits, content, metadata validation and measurable organic growth."
+version = "5.0.0"
+description = "SEO, GEO and AEO project strategy, technical diagnostics, migration checks, content and growth measurement."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

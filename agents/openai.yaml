@@ -1,4 +1,4 @@
 interface:
   display_name: "SEO · GEO · AEO Pro"
-  short_description: "SEO, GEO y AEO para contenidos, webs y auditorías"
-  default_prompt: "Usa $seo-geo-pro para adaptar este trabajo al nicho, las búsquedas y el lector, y verificar el resultado final."
+  short_description: "Estrategia, SEO técnico, contenidos y crecimiento orgánico"
+  default_prompt: "Usa $seo-geo-pro para evaluar en qué fase está el proyecto, decidir qué conviene hacer primero y verificar el resultado con datos."

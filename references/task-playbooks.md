@@ -13,6 +13,8 @@ Use this reference for complete work. Do not deliver generic checklists. Decide 
 
 ## 1. Complete SEO/GEO Audit
 
+Start with [project direction](project-direction.md) for an open mandate. Preserve a full audit's coverage even if one defect dominates the action plan.
+
 1. Define scope: domain, subdomains, country, language, CMS, goal, period, competitors and available sources.
 2. Collect signals:
    - Sitemap, robots, status codes, canonicals, meta robots and rendered HTML.
@@ -38,6 +40,8 @@ Choose a risk-based sample across page families, languages/markets, high-value U
 Use priority by consequence, not by issue name: `P0` for verified critical loss of eligibility, transactions or trust; `P1` for material high-value impact; `P2` for meaningful improvement; `P3` for incremental work. A single expected noindex, duplicate title or noncanonical URL is not automatically P0. Track inaccessible data and the decision it prevents. Adapt the report to material findings rather than filling empty chapters.
 
 ## 2. Technical Audit
+
+For crawl allocation, log analysis, multi-market sites, incidents and release decisions use [technical operations](technical-operations.md).
 
 Review:
 
@@ -178,13 +182,7 @@ For each proposed internal link, identify source URL, destination URL, contextua
 
 ## 8. Competitive Analysis
 
-Classify competitors as business/offer competitors, organic competitors for a specific intent, or sources cited/recommended by an AI surface. They may differ. Record query/prompt, market, language, device, engine and date before comparing them. Read decisive pages in full; do not invent findings from search snippets.
-
-Review intent, page type, depth, structure, proof, authorship, trust, internal links, schema, UX, performance, entities, snippets, backlinks, freshness, visual assets, offer, CTA and exploitable gaps.
-
-The opportunity is not always "write more text". It may be better proof, architecture, UX, clarity, offer or specialization.
-
-When the objective is to overtake competitors, keep a small fixed panel of buyer queries paired with the site's intended URL and the observed rival URL. For repeatable localized observations, record which URL appears ahead on each query and any changes in result type. An unlocalized web search can identify candidates to inspect. Leave the relative position unknown until measured in the target market and device. Track qualified outcomes alongside the panel.
+Use [competitive intelligence](competitive-intelligence.md) to identify real alternatives for each query, compare journeys and sources, and select a gap the business can address. Verify any claimed lead with comparable localized observations.
 
 ## 9. GEO/AEO
 
@@ -301,32 +299,11 @@ For any scalable template family, load [programmatic-seo.md](programmatic-seo.md
 
 ## 15. SEO Migrations
 
-Pre-launch:
-
-- Inventory, traffic, conversions, keywords, backlinks, 301 mapping, canonicals, metadata, hreflang, schema, sitemaps, robots, Analytics/GSC/BWT, staging and crawl.
-
-Launch:
-
-- Active 301s, no accidental noindex, correct robots, final canonicals, final sitemaps, active tracking, Search Console/Bing submission and smoke test.
-
-Post-launch:
-
-- Live crawl, 404/5xx, logs, GSC/BWT, rankings, conversions, fix queue, baseline comparison and rollback if a critical failure appears.
+Follow [migration and release checks](technical-operations.md#migrations-and-releases). Reconcile the independent inventory and observed responses with [the offline map check](offline-checks.md#migration-map). Recommend a release decision and define the recovery path.
 
 ## 16. Traffic Drops
 
-1. Confirm it is a real organic drop, not tracking loss.
-2. Segment by country, device, page type, query, URL and date.
-3. Review technical changes.
-4. Review Google/Bing updates.
-5. Review indexation.
-6. Review competition and SERP changes.
-7. Review affected content.
-8. Review backlinks and authority.
-9. Review seasonality.
-10. Separate loss of impressions, CTR, ranking and demand.
-
-Do not attribute a drop to a core update without temporal and comparative evidence.
+Use [traffic loss and attribution](technical-operations.md#traffic-loss-and-attribution), [the operating loop](operating-loop.md) and [the offline comparison](offline-checks.md#search-performance) for comparable cohorts. For a confirmed policy action use the relevant recovery path.
 
 ## 17. Reporting
 

@@ -4,7 +4,6 @@
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-0099ff)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![tests](https://img.shields.io/badge/tests-19%20passing-brightgreen)](tests/)
 [![SEO/GEO](https://img.shields.io/badge/SEO%2FGEO-Pro-14B8A6)](references/task-playbooks.md)
 [![AI Search](https://img.shields.io/badge/AI%20Search-ready-7C3AED)](references/source-of-truth.md)
 
@@ -21,7 +20,9 @@
 
 **SEO/GEO Pro is a senior, evidence-first SEO, generative-search and product organic-growth skill for [OpenAI Codex](https://openai.com/codex/).** It helps Codex audit websites, plan and build complete page experiences, diagnose technical SEO issues, connect search discovery to product value, improve AI-search citability, and keep public copy clean before publishing.
 
-**Version 4.0** adds [editorial and keyword workflows](references/editorial-workflow.md), [answer quality and citation measurement](references/answers.md), and an [offline article body check](references/qa-gates.md#article-body-check).
+**Version 5.0** adds [project strategy and resource allocation](references/project-direction.md), [competitor and authority research](references/competitive-intelligence.md), [technical operations](references/technical-operations.md) and [offline migration and search performance checks](references/offline-checks.md).
+
+For individual pages, use [editorial and keyword workflows](references/editorial-workflow.md), [answer quality and citation measurement](references/answers.md), and an [offline article body check](references/qa-gates.md#article-body-check).
 
 It is built for operators who want the judgment of a senior SEO strategist inside an agent workflow: official-source discipline, clear evidence labels, business prioritization, migration awareness, public-copy QA, and small executable helpers for safer URL inspection.
 
@@ -130,7 +131,11 @@ playwright install chromium
 
 ## Quick Start
 
-Use natural language in Codex:
+Start with a project decision or a specific task.
+
+```text
+Use $seo-geo-pro to take charge of organic growth. Inspect our current markets, offer, site and results. Choose the most valuable next action within our capacity, explain the tradeoff and define how we will verify it.
+```
 
 ```text
 Audit https://example.com for technical SEO and GEO. Prioritize only issues with evidence.
@@ -261,7 +266,7 @@ SEO/GEO Pro does **not** replace Screaming Frog, Ahrefs, Semrush, Sistrix, Searc
 
 | Priority | Area | Evidence | Evidence Label | Action | Metric |
 |---|---|---|---|---|---|
-| P1 | Citability | Key service page has no direct definition or source-backed answer block | Confirmed | Add concise definition, proof and FAQ block | AI referrals, cited page tracking, branded search |
+| P1 | Citability | Key service page has no direct definition or source-backed answer block | Confirmed | Clarify the answer and place supporting evidence beside it | AI referrals, cited page tracking, branded search |
 
 ## Roadmap
 
@@ -276,6 +281,14 @@ SEO/GEO Pro does **not** replace Screaming Frog, Ahrefs, Semrush, Sistrix, Searc
 seo-geo-pro/
   SKILL.md
   references/
+    project-direction.md
+    competitive-intelligence.md
+    technical-operations.md
+    offline-checks.md
+    operating-loop.md
+    metadata-audit.md
+    answers.md
+    editorial-workflow.md
     source-of-truth.md
     task-playbooks.md
     content-system.md
@@ -289,6 +302,11 @@ seo-geo-pro/
     seo_parse_html.py
     seo_render_page.py
     seo_public_copy_guard.py
+    seo_article_check.py
+    seo_metadata_audit.py
+    seo_csv.py
+    seo_migration_check.py
+    seo_search_delta.py
   tests/
   agents/
     openai.yaml
@@ -326,6 +344,17 @@ Evidence labels:
 - Optional Playwright Chromium for rendered checks.
 
 ## Helper Scripts
+
+### Project and article checks
+
+```bash
+python scripts/seo_search_delta.py cohorts.csv
+python scripts/seo_migration_check.py plan.csv capture.csv
+python scripts/seo_article_check.py post.md --url https://example.com/blog/post
+python scripts/seo_metadata_audit.py --manifest captures.json --report audit.json
+```
+
+Read the [CSV formats and interpretation](references/offline-checks.md), [article check](references/qa-gates.md#article-body-check) and [capture manifest](references/metadata-audit.md) before running these commands.
 
 ### Safe URL Validation
 
@@ -381,6 +410,14 @@ The guard flags internal SEO language such as `SEO ownership`, `cannibalization`
 ## Documentation
 
 - [Main skill](SKILL.md)
+- [Project direction](references/project-direction.md)
+- [Competitive intelligence](references/competitive-intelligence.md)
+- [Technical operations](references/technical-operations.md)
+- [CSV inputs and interpretation](references/offline-checks.md)
+- [Operating loop](references/operating-loop.md)
+- [Article workflow](references/editorial-workflow.md)
+- [Answer quality](references/answers.md)
+- [Metadata audit](references/metadata-audit.md)
 - [Source of truth](references/source-of-truth.md)
 - [Task playbooks](references/task-playbooks.md)
 - [Content and page production system](references/content-system.md)

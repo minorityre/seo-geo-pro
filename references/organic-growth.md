@@ -13,6 +13,10 @@ Use this reference for organic-growth strategy, content portfolios, conversion, 
 7. Measurement and experiments
 8. Operating roadmap
 
+For the recurring workflow, data reconciliation and change record, read [operating-loop.md](operating-loop.md). Use it when selecting the next intervention or assessing an ongoing test; this reference defines the strategy and measurement principles.
+
+For investment decisions use [project direction](project-direction.md). For earned links, competitor comparisons or split tests apply [competitive intelligence](competitive-intelligence.md).
+
 ## 1. Growth Model
 
 Organic traffic is an input, not the outcome. Model the complete path:
@@ -181,6 +185,8 @@ Separate:
 - `Guardrails`: errors, abandonment, complaints, accessibility, CWV, low-quality leads and returns.
 
 Scroll depth, time on page and raw sessions are diagnostic, not universal success metrics or ranking factors.
+
+Evaluate value in context: direct conversions, assisted conversions, activation, support and audience outcomes are different jobs. Zero recorded sales cannot establish that a page is worthless without sufficient qualified traffic, an appropriate attribution window and verified instrumentation. Include lead quality, margin, refunds and capacity when those change the business decision.
 
 For an experiment, record:
 

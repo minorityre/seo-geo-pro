@@ -1,6 +1,6 @@
 # Source of Truth for SEO/GEO
 
-Targeted review on 2026-12-12. The ledger records which sources were checked. Earlier dates remain for inherited material.
+Targeted reviews on 2026-12-12 and 2026-12-13. The ledger records which sources were checked. Earlier dates remain for inherited material.
 
 Use this reference when a task depends on current policies, crawlers, AI Search, snippets, structured data, Core Web Vitals, YMYL, AI-generated content or claims about ranking, citations or platform controls. Re-open the decisive source at execution time; this registry can become stale.
 
@@ -72,6 +72,15 @@ Do not say “Google rewards X” when the source says only that X helps users o
 - [Images](https://developers.google.com/search/docs/appearance/google-images), [video](https://developers.google.com/search/docs/appearance/video) and [Discover](https://developers.google.com/search/docs/appearance/google-discover)
 - [Local ranking](https://support.google.com/business/answer/7091?hl=en) and [Business Profile representation](https://support.google.com/business/answer/3038177?hl=en)
 
+### Technical operations and recovery
+
+- [Traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops), [Search Status Dashboard](https://status.search.google.com/), [core updates](https://developers.google.com/search/docs/ranking/core-updates), [Trends](https://developers.google.com/search/docs/monitor-debug/trends-start) and [Search Console vs Analytics](https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console)
+- [Manual Actions](https://support.google.com/webmasters/answer/9044175), [Security Issues](https://support.google.com/webmasters/answer/9044101) and [disavow conditions](https://support.google.com/webmasters/answer/2648487)
+- [Google crawler verification](https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests), [crawl budget](https://developers.google.com/crawling/docs/crawl-budget), [Crawl Stats](https://support.google.com/webmasters/answer/9679690) and [HTTP status handling](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes)
+- [Robots directives](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag), [JavaScript processing](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [URL Inspection](https://support.google.com/webmasters/answer/9012289) and [sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+- [Redirects](https://developers.google.com/search/docs/crawling-indexing/301-redirects), [changed URLs](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes), [hosting moves](https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes), [Change of Address](https://support.google.com/webmasters/answer/9370220) and [international sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
+- [Search performance reporting](https://support.google.com/webmasters/answer/7576553) and [bulk data export](https://support.google.com/webmasters/answer/12918484). Verify time zone, aggregation, data completeness and query privacy before analysis. Check existing exports before enabling services with billing implications.
+
 ### Bing and Microsoft
 
 - Bing Webmaster Guidelines/help: https://www.bing.com/webmasters/help/
@@ -106,6 +115,8 @@ Do not say “Google rewards X” when the source says only that X helps users o
 
 | Claim group | Last checked | Decisive source and limit |
 |---|---|---|
+| Technical operations and recovery | 2026-12-13 | Official documentation linked above. Verify current reports and the actual site's configuration independently |
+| Competitors, links and split testing | 2026-12-13 | [Method references](competitive-intelligence.md). Practitioner workflows and arithmetic are analytical choices, not ranking rules |
 | Google AI attribution, eligibility, Search Console controls and reports | 2026-12-12 | AI optimization and factuality, report and control help, December announcements and Search Analytics reference. Account access not tested |
 | Reader language, links, snippets, spam and accessible copy | 2026-12-12 | Search Essentials, helpful content, spam policies, WAI and editorial sources above. Bold emphasis is editorial judgment |
 | Pagination, facets, canonical, local, language and feature decisions | 2026-12-12 | Technical decision sources above and changelog for FAQ retirement. Recheck actual product eligibility |
