@@ -31,7 +31,11 @@ Use this reference for complete work. Do not deliver generic checklists. Decide 
 4. Prioritize P0/P1/P2/P3 with impact, effort, risk, evidence and owner.
 5. Deliver an action plan, not an infinite inventory.
 
-P0 usually includes accidental noindex, broken robots, severe canonical errors, failed migrations, major traffic drops, critical duplication, money pages blocked from crawling and 5xx errors.
+Track coverage with `reviewed`, `partial`, `unavailable` or `not applicable` for each relevant area: crawl/index/render; architecture/international; performance; content/intent/trust; keywords/competitors; schema; links/brand/local; AI search; analytics/conversion; UX/accessibility. Record the evidence, URL/template sample, date and limit. Do not turn missing access into a passing score. Delegate independent areas only when useful and allowed; never simulate tool or agent execution.
+
+Choose a risk-based sample across page families, languages/markets, high-value URLs, low-traffic/empty states, pagination/facets and recently changed routes. State inventory size, examined count and exclusions. Reconcile sitemap/crawl with GSC, analytics and logs where available to discover orphans; a sitemap alone cannot prove the full URL universe.
+
+Use priority by consequence, not by issue name: `P0` for verified critical loss of eligibility, transactions or trust; `P1` for material high-value impact; `P2` for meaningful improvement; `P3` for incremental work. A single expected noindex, duplicate title or noncanonical URL is not automatically P0. Track inaccessible data and the decision it prevents. Adapt the report to material findings rather than filling empty chapters.
 
 ## 2. Technical Audit
 
@@ -42,7 +46,7 @@ Review:
 - Status: 200, 3xx, 4xx, 5xx and soft 404s.
 - Indexability: meta robots, X-Robots-Tag, accidental noindex and wrong canonical.
 - Canonicals: duplicates, parameters, variants, pagination and international versions.
-- Redirects: chains, loops, incorrect 302s and lost mapping.
+- Redirects: chains, loops, permanence matching the intended move and lost mapping. A 302 is not inherently an error.
 - JS/rendering: initial HTML, final DOM, links in DOM, critical content and hydration errors.
 - Architecture: depth, hubs, breadcrumbs, orphan pages and links to money pages.
 - Facets/parameters: index, noindex, canonical or block depending on demand and value.
@@ -54,9 +58,30 @@ Review:
 
 Minimum output: issue, evidence, affected URLs, impact, technical action and validation.
 
+For batch metadata and source/render comparisons, use [metadata-audit.md](metadata-audit.md). For performance, sample relevant templates on mobile/desktop, record URL-level versus origin-level field coverage and separate field percentiles from lab diagnostics. A PageSpeed score is not a ranking prediction. Use lab traces to locate causes when field data is absent, not to invent field results.
+
+Check publication intent before robots/noindex/canonical changes. A blocked page may not expose noindex to crawlers. A canonical signal does not prove Google's selection, and `site:` is not an exact index count. Avoid link disavow based solely on a third-party toxicity score; require evidence of meaningful link-spam risk and review current official guidance.
+
+### Resolve common technical conflicts
+
+Use the relevant [source registry](source-of-truth.md) entries before changing live behavior.
+
+| Case | Decide and verify |
+|---|---|
+| Page should be found | Inspect real incoming hrefs, robots access, final HTTP status, rendered content, headers/meta, canonical, sitemap and selected canonical/index state if available. Check important links exist without typing, scrolling, consent or clicking a load button. |
+| Duplicate, retirement or private data | Keep a useful duplicate accessible with a consistent preferred equivalent. For a permanent move redirect to the relevant successor in one hop and update all signals. For a removed URL with no replacement return a genuine missing-resource response. For public exclusion allow discovery of noindex. Protect private data with access control. |
+| Pagination or infinite scroll | Give each useful page its own stable URL, canonical and sequential hrefs. Test a deep page directly and traverse without scrolling. Do not canonicalize an entire sequence to page one. |
+| Facets or internal search | Identify valuable combinations, control link generation and parameter permutations, and protect product discovery. For crawlable nonsense, duplicate filters, empty filter results and nonexistent page numbers follow Google's 404 guidance. Distinguish a temporarily out-of-stock product with lasting demand. Blocking crawl is different from removing an indexed URL. |
+| Localization | Check translated main content and local terms, correct lang, same-language canonical where applicable, absolute self and reciprocal hreflang, optional fallback x-default, language switcher, geo redirects, destination currency, sitemap consistency and local internal anchors. Check actual pairs. |
+| CMS, Shopify, plugin or JS template | Locate the owner of head fields, article body, theme and app-injected schema. Prevent conflicting generators and duplicated H1/brand. Diff source and rendered captures across normal, translated and edge examples. Preserve the platform's URL conventions. Avoid site-wide fixes for isolated bad data. |
+| Images, video, News or Discover | Inspect actual asset loading, dimensions, responsive candidates, crawlability, attribution, captions, previews and secondary content. When video search is the goal check the watch page and thumbnail separately. Check current feature-specific preview, image, byline, date and transparency requirements. Separate Discover volatility from a loss in Web Search. |
+| Product variants | Identify the exact selectable variant, SKU and market. Compare landing URL, selected state, availability, pricing, currency, structured data and feed. Distinguish single-page and multi-page variant models before choosing canonicals and ProductGroup markup. Verify an unavailable variant. |
+
+For a template fix capture a failing example, a working control and an edge state. Repeat after the change in the same environment. For a move test the mapping, final canonical, incoming links, alternates, deep links, rollback path and monitoring. Never redirect all removed URLs to the homepage.
+
 ## 3. Keyword Research and Intent
 
-Do not start with volume. Start with business and intent.
+Apply [query evidence and assignment](editorial-workflow.md) before choosing a target. Do not start with volume. Start with business and intent.
 
 1. Define offer, ICP, market, funnel and conversions.
 2. Build universes:
@@ -97,7 +122,7 @@ Include:
 - Required proof.
 - Information-delta and claim ledgers.
 - H1/H2/H3 structure.
-- GEO blocks.
+- Answer format, decisive qualification and supporting source where useful.
 - Internal links.
 - External links.
 - Schema.
@@ -115,12 +140,12 @@ Include:
 2. Review current performance when available: GSC, analytics, conversions and rankings.
 3. Review current SERP and intent.
 4. Detect mismatch in title, H1, intro, proof, entities, thin content, duplication, CTA, links or schema.
-5. Propose before/after for title, description, H1, intro, H2/H3, FAQs, GEO blocks, links and schema.
+5. Propose before/after only for elements that need changing: title, description, H1, intro, headings, useful questions, links or supported schema. Do not add FAQs or GEO blocks by default.
 6. Validate intent, cannibalization, quality and absence of internal language.
 
 ## 6. Content Creation
 
-Load [content-system.md](content-system.md) and follow its admission, contract, depth, evidence, design and publication gates.
+Load [content-system.md](content-system.md) and [editorial-workflow.md](editorial-workflow.md) and follow its admission, contract, depth, evidence, design and publication gates.
 
 Critical rules:
 
@@ -145,29 +170,25 @@ Rules:
 
 - Do not create pages if there is no differentiated intent or value.
 - Do not split by keyword when users expect one answer.
-- Consolidate when two URLs compete for the same intent.
+- Consider consolidation when overlap harms the user journey or visibility and neither URL has a distinct job. Shared keywords, similar titles or appearing for one query do not alone prove harmful cannibalization.
 - Create a new page when SERP, user, offer or expected format is different.
 - Link from pages with authority and context.
 
+For each proposed internal link, identify source URL, destination URL, contextual placement, anchor and user purpose. Confirm the destination is canonical and useful, the anchor is descriptive, and a real crawlable link exists. Prioritize orphans and important journeys without fixed quotas or forced exact-match anchors. Preserve existing route conventions unless evidence justifies changing them.
+
 ## 8. Competitive Analysis
 
-Analyze real SERP competitors, not only business competitors.
+Classify competitors as business/offer competitors, organic competitors for a specific intent, or sources cited/recommended by an AI surface. They may differ. Record query/prompt, market, language, device, engine and date before comparing them. Read decisive pages in full; do not invent findings from search snippets.
 
 Review intent, page type, depth, structure, proof, authorship, trust, internal links, schema, UX, performance, entities, snippets, backlinks, freshness, visual assets, offer, CTA and exploitable gaps.
 
 The opportunity is not always "write more text". It may be better proof, architecture, UX, clarity, offer or specialization.
 
+When the objective is to overtake competitors, keep a small fixed panel of buyer queries paired with the site's intended URL and the observed rival URL. For repeatable localized observations, record which URL appears ahead on each query and any changes in result type. An unlocalized web search can identify candidates to inspect. Leave the relative position unknown until measured in the target market and device. Track qualified outcomes alongside the panel.
+
 ## 9. GEO/AEO
 
-Optimize so answer systems can understand, retrieve and cite useful fragments.
-
-Use precise definitions, direct answers, descriptive headings, self-contained statements, data, examples, sources, comparisons, real FAQs, consistent entities, authorship, dates, visible HTML, representative schema and consistent external brand facts.
-
-Avoid unsupported claims, vague text, paragraphs that depend too heavily on previous context, prompt injection, empty "optimized for AI" claims and accidental blocking of AI search crawlers when citation is the goal.
-
-Measurement: Google Search Generative AI performance when available, Bing AI Performance, assistant referrals, verified logs, cited pages, grounding queries, brand mentions, share of visibility and assisted conversions. Keep indexation, retrieval, citation, prominence, claim absorption/fidelity, referral and business outcomes separate. Repeat representative prompts/queries and record surface, market, date, device and model/interface when known.
-
-Do not encode citation/statistics/FAQ rewrites as a universal recipe. Current empirical studies disagree and production engines change; treat such interventions as controlled experiments.
+Apply [answer quality and measurement](answers.md) and the [current platform controls](source-of-truth.md). Match the intervention to the failing step and verify the factual accuracy of any claimed citation.
 
 ## 10. Ecommerce SEO
 
@@ -233,7 +254,7 @@ Review:
 - Citations/directories.
 - Local links.
 
-Do not create city pages without real capacity, local proof or a specific proposition. Avoid doorway pages.
+Distinguish a physical office, a service area and a hybrid business. Check profile eligibility, real-world name, categories, address visibility, hours and appointment destination against owner records. Verify reviews and their provenance. Separate map visibility from local organic performance. Do not create city pages without real capacity, local proof or a specific proposition. Avoid doorway pages.
 
 ## 13. Publisher and Editorial SEO
 
@@ -269,7 +290,7 @@ Risks:
 Actions:
 
 - Minimum thresholds for indexation.
-- Noindex for pages without value.
+- Handle empty, duplicate, missing and low-value states according to URL purpose and the technical conflict table.
 - Internal linking by categories and locations.
 - Schema when appropriate.
 - Moderation.

@@ -31,6 +31,9 @@ DEFAULT_PATTERNS = [
     r"\bcrawl\s+budget\b",
     r"\binternal\s+seo\s+note\b",
     r"\bcluster\s+ownership\b",
+    r"\bnota\s+(?:seo\s+interna|interna\s+(?:de\s+)?seo)\b",
+    r"\b(?:keyword|palabra\s+clave|paraula\s+clau)\s+(?:objetivo|objectiu)\b",
+    r"\b(?:riesgo\s+de\s+canibalizaci[oó]n|risc\s+de\s+canibalitzaci[oó])\b",
 ]
 
 TEXT_EXTENSIONS = {

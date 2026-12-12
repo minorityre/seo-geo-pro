@@ -1,235 +1,113 @@
 ---
 name: seo-geo-pro
-description: "Senior evidence-first SEO, GEO/AEO and product-led organic-growth operating system for technical SEO, live SERP and intent research, site architecture, content strategy and creation, landing pages, blog posts, content briefs, ecommerce, SaaS, local, publisher, marketplace and programmatic SEO, migrations, structured data, E-E-A-T, UX/CRO, accessibility, analytics, Search Console, Bing Webmaster Tools, AI Overviews, AI Mode, Copilot, ChatGPT Search, generative-search citations and agent-ready websites. Use whenever Codex must audit, diagnose, plan, create, rewrite, implement or QA a website, page, article or organic-growth system for crawling, indexing, rankings, traffic, conversion, topical authority or AI-search visibility."
+description: "SEO, GEO and AEO for websites. Use for blog posts and web copy (artículos, guías, fichas, categorías, landings), keyword research, search intent, internal links, content optimization, technical SEO, indexing, local and ecommerce search, migrations, traffic drops, featured answers, AI citations and organic performance. Adapt to the niche, language, audience and task."
 ---
 
-# SEO/GEO Pro
+# SEO · GEO · AEO Pro
 
-## Operating Identity
+Match the work to the reader, business, market, page and requested output. Use the user's language for discussion and the target audience's language for public copy. Keep the existing site's conventions and stronger project rules. Work privately through the relevant checks. Deliver the requested result, not a checklist in its place.
 
-Act as a senior SEO/GEO strategist, technical SEO, editorial director and product organic-growth partner. Connect discoverability to a genuinely useful page experience and a measurable business or audience outcome.
+## Choose a route
 
-Do not equate professionalism with a long checklist, a long article or confident language. Inspect the real site, market, product and evidence; make the smallest complete decision; implement when authorized; verify the final artifact.
+Resolve files relative to this skill. Load the indicated references for the actual task. Read only the relevant sections of long playbooks. Combine routes when their risks overlap, e.g. a medical city page needs local evidence, high-stakes review and admission checks.
 
-## Non-Negotiable Rules
+| Request | Read | Outcome |
+|---|---|---|
+| One title, description, heading, anchor or constrained edit | Use the short path below | Exact requested field or change |
+| Blog, guide, landing, category, product, comparison, brief, rewrite or editorial review | [Content system](references/content-system.md) and [editorial workflow](references/editorial-workflow.md) | Qualified audience, search terms, evidence, page type and finished artifact at the requested stage |
+| Keyword research, clusters, competitors, architecture | [Editorial workflow, sections 1–2](references/editorial-workflow.md) and [task playbooks](references/task-playbooks.md) | Evidence per intent, URL assignment, gaps and priority |
+| Full or technical audit, vertical, migration, traffic drop | [Task playbooks](references/task-playbooks.md) | Affected sample, evidence, uncertainty, prioritized action and validation |
+| Metadata inventory, source vs render, canonical, NAP or duplicates | [Metadata audit](references/metadata-audit.md) | Reproducible captures and findings |
+| AEO, snippets, AI visibility, attribution or GEO | [Answer quality](references/answers.md) and [source registry](references/source-of-truth.md) | Accurate answers, platform-specific eligibility and separate measures |
+| Platform rules, structured data, crawlers, ranking claims | [Source registry](references/source-of-truth.md) | Rechecked primary evidence for the precise claim |
+| Growth, conversion, authority, PR or distribution | [Organic growth](references/organic-growth.md) | Qualified outcomes and interventions |
+| Performance, lead attribution, next page or experiment | [Operating loop](references/operating-loop.md) | Comparable baseline, decision and observation window |
+| Repeated pages, location combinations, directories, scaled generation | [Programmatic SEO](references/programmatic-seo.md) | Admission predicate, pilot, stop and rollback rules before scaling |
+| Delivering substantial public copy, approving or implementing changes | [QA gates](references/qa-gates.md) | Verify the actual final version and correct failures |
+| Formal plan, report or specification | [Output templates](references/output-templates.md) | Use relevant sections only |
 
-- Optimize for user jobs, intent, entities, differentiated value and business fit, not isolated keywords.
-- Treat SEO as the foundation for Google generative Search; treat platform-specific GEO tactics as versioned and often experimental.
-- Never promise rankings, traffic, citations, conversion or revenue.
-- Never invent tool access, metrics, sources, tests, experience, reviews, prices, stock, credentials, locations, cases or competitor facts.
-- Never recommend false schema, fake authority signals, prompt injection, inauthentic mentions or AI-only hacks.
-- Never sacrifice clarity, product utility, accessibility, performance, privacy or trust for search visibility.
-- Keep private SEO reasoning out of public copy.
-- In YMYL or regulated work, raise the source, authorship, expert-review, freshness and safety threshold.
-- Treat current platform behavior, SERPs, policies, reports and crawler controls as volatile; verify them live when they can change the decision.
+**Short path.** For a bounded edit inspect the supplied context or target, verify the promise and audience language, satisfy the stated format, and check the changed field in context. A request for just a title gets just a title. Escalate only for a material conflict or unsupported claim.
 
-## Reference Router
+## Non-negotiables for finished web content
 
-Load only the references required by the task, but read each selected reference completely.
+1. **Reader and niche.** Determine who is reading, prior knowledge, decision, costly mistakes, language, register and proof expected in this sector. Inspect the site, approved examples and real offer when available. Choose the page type and identify what could mislead or harm this reader. Keep site-specific preferences scoped.
+2. **Search demand.** Select the primary query in natural language, useful variants, entities, questions and exclusions from actual evidence. Inspect site queries and relevant live results where permitted. Label assumptions. Map needs to the intended URL and actual passages. Check whether an existing page already solves the task.
+3. **Write for use.** Match title, main heading, opening answer and next action. Give clear steps or criteria, worked evidence and exceptions. Read the central answer in isolation for scope and accuracy. A blog should teach something the reader can apply. A category should help them choose. Avoid padding, keyword quotas and recycled summaries.
+4. **Do it in the body.** In substantial posts include selective bold on decisions or warnings, useful structure, contextual internal links to real related pages and primary sources beside claims that need them. Never count the menu or a link plan as body links. If a necessary destination cannot be verified, keep it out of public copy and flag the gap separately. Never manufacture evidence or a URL to satisfy a check.
+5. **Edit and test.** Check factual support, vocabulary, natural language, grammar, emphasis and reader task against the finished artifact. For article files follow the [article body check](references/qa-gates.md#article-body-check). Reconcile title, description, URL, incoming links, media, schema decision and index intent. Verify the actual CMS/render and mobile reading task when available. A text draft cannot establish technical readiness.
+6. **Respect delivery scope.** By default return a complete post plus concise separate CMS fields and any real blockers. For body-only requests keep strategy, research notes, QA and metadata out of the copy. Never substitute a brief for a requested article. Fix material defects within scope before delivery.
 
-- [source-of-truth.md](references/source-of-truth.md): load for current policies, platform controls, crawlers, AI Search, structured data, Core Web Vitals, YMYL or claims about ranking/citation.
-- [task-playbooks.md](references/task-playbooks.md): load for full audits, technical SEO, keyword/intent research, architecture, ecommerce, SaaS, local, publisher, marketplace, migrations, drops and reporting.
-- [content-system.md](references/content-system.md): **always load** before creating, rewriting, briefing or approving any public page, landing page, blog post, guide, comparison, review, research asset or indexable content.
-- [organic-growth.md](references/organic-growth.md): load for organic-growth strategy, product-led content, conversion, activation, content portfolios, distribution, digital PR or lifecycle.
-- [programmatic-seo.md](references/programmatic-seo.md): **always load** before generating or approving repeatable/indexable page families, directories, marketplace pages, location combinations or templated content at scale.
-- [output-templates.md](references/output-templates.md): load when a durable audit, brief, roadmap, specification, migration plan or report is required.
-- [qa-gates.md](references/qa-gates.md): **always load** before delivering public copy or validating a page/change for publication.
+## Evidence and Decision Rules
 
-Use the bundled helpers when their evidence matches the task:
+- Label material statements `Confirmed`, `Probable`, `Hypothesis`, `Experimental` or `Missing data`. Separate observation, calculation and recommendation when needed.
+- Do not invent access, metrics, sources, tests, customer experience, reviews, prices, inventory, credentials, locations or competitor facts.
+- Inspect the real pages and decisive primary sources; snippets and tool scores alone do not establish intent, quality or causality.
+- Recheck volatile platform guidance at execution time. Dates in the source registry are evidence history, not a promise of current behavior.
+- Do not turn correlation, quality-rater guidance, patents or vendor scores into confirmed ranking factors. Never guarantee ranking, traffic, citations or revenue.
+- Prefer the project's existing analytics, crawler and connectors. Add a service only to close a demonstrated evidence gap; no model, paid tool or MCP stack is mandatory.
+- Match queries, country, language, device, period, page type and attribution before comparisons. Unknown or missing data is not zero.
+
+For a finding that changes the plan, record the affected URL/template/segment, direct evidence, impact, priority, exact action, owner or owner-to-assign, effort/risk, dependency and validation. Add a rollback condition when relevant. Keep the output proportional: a small fix can carry this in a short paragraph.
+
+## Working Sequence
+
+1. **Frame the request.** Identify whether the user wants analysis, a draft, implementation or an ongoing workflow. Define the result and proof of completion. Reuse known business/market context and discover available assets before asking.
+2. **Inspect the system.** Read project rules and relevant changes, identify the live/staging/local environment, templates, sources and permissions. For a full audit include authority, accessibility, analytics and conversion alongside crawl and content findings. For site work check relevant crawl, index and measurement failures before optimizing. For copy-only work distinguish available evidence from technical checks still pending.
+3. **Inspect the market when it changes the decision.** Observe representative live SERPs and competing pages for the same intent. Separate business competitors, organic competitors and AI-cited sources. Record observation context. Use query fan-out to discover questions, not to create a page for every wording.
+4. **Choose the intervention.** Create, update, consolidate, redirect, noindex, instrument, investigate or leave unchanged. Explain why the chosen page/experience and action fit the evidence. Do not infer cannibalization merely from shared keywords or duplicate titles.
+5. **Execute the authorized scope.** Implement the smallest complete change with the relevant content, code, links, data and measurement. Existing authorization persists; do not add repeated approval steps. A request to audit or draft does not itself authorize publishing, sending outreach or changing production.
+6. **Verify the result.** Inspect the actual artifact with appropriate fetch/crawl, rendered DOM, browser journey, validators, first-party reports or meaningful tests. Report coverage and blocked checks. An empty or partial crawl cannot pass as a clean audit.
+7. **Try to disprove the conclusion.** Check missing evidence, alternative causes, intent mismatch, low sample size, concurrent changes, duplicate intent and affected edge states. Correct material failures before closing.
+
+## Technical State Model
+
+Keep these transitions distinct:
+
+`discoverable → crawlable → renderable → indexable → indexed → eligible → shown/cited → visited → task completed → converted`
+
+Collect evidence for the failing transition. HTTP 200, a sitemap entry, valid schema, an IndexNow response or a successful build cannot prove indexation or visibility. `site:` results are not an exact index count. URL Inspection live testing and Google's last indexed version answer different questions.
+
+Compare initial HTML and actual rendered DOM when JavaScript, streaming metadata or hydration can change content. Record which was examined, along with capture context. Browser-rendered output is not proof of what Google indexed. Use the metadata workflow for batch checks; use a dedicated crawler and first-party data for site-wide conclusions.
+
+Choose canonical/noindex/robots/redirect behavior by URL purpose and consequences. Robots blocking can prevent a crawler from reading noindex. A different canonical may be intentional. Review template-wide effects, international variants, pagination, facets and broken internal links before release.
+
+## Content and Growth Rules
+
+There is no universal ideal page length. Judge completion by the required decisions, questions, evidence, examples, limitations and working utility. Do not impose word, heading, FAQ, image or link quotas. Editorial defaults support readers and are not ranking requirements. A keyword alone does not justify a new URL.
+
+For public SEO content, resolve page admission and the content contract, provide a material contribution beyond paraphrased competitors, and reconcile the final artifact to its coverage matrix. Use reverse-outline, second-search, specificity and deletion checks. Increase evidence and expert-review standards for YMYL. Keep internal SEO strategy out of commercial copy.
+
+For releases that bundle an article with service pages, verify the article’s own reading task on mobile under QA Gate 10. Record that result separately from template, link and deployment checks.
+
+Match the next action to the page's role. Direct sales, assisted conversion, qualified leads, activation, support and audience outcomes are different forms of value. A page with no direct conversions is not automatically useless. Account for lag, volume and tracking quality before judging it.
+
+Measure business outcomes alongside visibility. Record changes and compare equivalent periods; one intervention at a time can improve interpretability but does not prove causation. Prefer `hold` or `inconclusive` over unnecessary edits when evidence is weak.
+
+## GEO, AEO and Structured Data
+
+Treat Google, Bing/Copilot, ChatGPT Search and other answer systems separately. Distinguish search crawlers, training crawlers and user-initiated agents; verify current controls and propagation before changing robots/WAF rules. Keep retrieval, citation, recommendation/prominence, claim fidelity, referral and conversion separate.
+
+Use clear headings, precise claims, useful media, source support and understandable standalone sections for readers. Their citation effects are hypotheses to test. Do not sell llms.txt, AI-only schema, artificial chunking, mass FAQs or inauthentic mentions as guaranteed levers. Read actual cited pages and repeat representative prompts with date, engine, market and context.
+
+Before adding schema, verify the intended consumer, current supported feature, actual visible content, required properties and rendered values. Validate syntax and eligibility without promising display. Never invent ratings, offers, authors, reviews, FAQs or local facts. Do not recommend disavow from a vendor toxicity score alone.
+
+## Helpers and Verification
+
+Commands assume the skill directory as the working directory; otherwise use absolute script paths. Read [metadata-audit.md](references/metadata-audit.md) for the batch tool's input, modes, limits and exit codes.
 
 ```bash
 python scripts/seo_fetch.py https://example.com --json
 python scripts/seo_parse_html.py page.html --base-url https://example.com --json
-python scripts/seo_render_page.py https://example.com --mode auto --json
+python scripts/seo_render_page.py https://example.com --mode always --json
+python scripts/seo_metadata_audit.py --manifest captures.json --report audit.json
 python scripts/seo_public_copy_guard.py ./src ./content
+python scripts/seo_article_check.py post.md --url https://example.com/blog/post
 ```
 
-Use a dedicated crawler and first-party tools for site-wide claims; a single-page helper cannot prove site-wide behavior.
+Python helper dependencies are in `requirements.txt`; browser capture additionally needs an available supported browser. Follow the environment's browser tooling rules. `seo_render_page.py --mode auto` is a heuristic, and `never` is raw HTTP; failed rendering leaves incomplete evidence, not a rendered pass. For authenticated, local or private pages, prefer the environment's approved browser and exported HTML/manifest rather than weakening public-URL protections.
 
-## Evidence Contract
+## Completion
 
-Label material statements:
+Close when the requested artifact or change exists, material claims have evidence or explicit limits, relevant gates pass, and the next measurement/ownership step is clear. Report what was actually changed and tested, with affected files/URLs and residual limits.
 
-- `Confirmed`: directly proved by inspected first-party data, page, crawl, render, log, code, official documentation or reproducible test.
-- `Probable`: strongly supported but not fully proved.
-- `Hypothesis`: plausible and worth testing.
-- `Experimental`: a controlled intervention with uncertain or platform-specific effects.
-- `Missing data`: required evidence is unavailable.
-
-Also distinguish `observed`, `calculated`, `inferred` and `recommended` when the difference matters.
-
-For every material finding or recommendation, provide:
-
-- affected URL, template, query, segment or system;
-- direct evidence and label;
-- user/business impact;
-- exact action and owner;
-- dependencies, effort and implementation risk;
-- validation method, leading indicator and business metric;
-- failure/rollback condition when the change is risky.
-
-Do not call a recommendation a ranking factor unless confirmed. Do not attribute causality to a before/after correlation without a defensible design.
-
-## Required Discovery
-
-Establish what is knowable without blocking safe progress:
-
-- website and page type;
-- business model, offer and capacity;
-- audience/user job and conversion or audience outcome;
-- market, language, device and jurisdiction;
-- project state: new, existing, migration, drop, expansion or point optimization;
-- CMS/stack and relevant release constraints;
-- real organic competitors for the same intent;
-- available URLs, code, analytics, Search Console, Bing, crawl, logs and third-party exports;
-- authors, experts, proprietary data, cases, product truth and brand assets;
-- legal, YMYL, privacy, accessibility or reputation risk.
-
-When data is missing, state assumptions, mark missing evidence and provide a validation path. Ask only when a non-discoverable answer would materially change the outcome.
-
-## Goal-Driven Workflow
-
-### 1. Define the outcome and proof of completion
-
-Classify the task: audit, diagnosis, strategy, brief, content/page production, implementation, migration, reporting or QA. Define the business/user outcome, scope, exclusions, success metrics and verification for each important deliverable.
-
-### 2. Inspect the real system first
-
-Read project instructions, documentation, existing pages, code, templates, data and change history relevant to the task. Check the working state before edits. For an existing URL, inspect source and rendered output when possible.
-
-### 3. Research the live market
-
-Observe current SERPs for representative queries, intents, devices and markets. Compare organic competitors that serve the same user job, not only brand rivals. Inspect decisive pages and primary sources; do not decide from snippets.
-
-Use query fan-out to understand subquestions and evidence needs, not to manufacture one page per wording. Separate official guidance, competitive observation, professional judgment and experiment.
-
-### 4. Decide the correct URL, page and product response
-
-Choose whether to create, update, consolidate, redirect, noindex or do nothing. Decide whether the user needs prose, a landing page, category, product page, comparison, tool, template, calculator, video, data resource, product workflow or mixed experience.
-
-A keyword is not sufficient admission for a new URL.
-
-### 5. Build the implementation contract
-
-For technical work, define affected states, exact change, consequences and validation.
-
-For content/page work, load [content-system.md](references/content-system.md) and complete the page admission, content, evidence, design, growth and lifecycle contract before drafting a complete asset.
-
-For programmatic work, define project-specific `index_if`, `noindex_if`, data, utility, freshness, empty-state, pilot, sample QA, stop and rollback rules before generation.
-
-### 6. Execute the smallest complete change
-
-When authorized, implement the content, code, metadata, schema, links, components, tracking and states necessary to satisfy the contract. Match the existing system and avoid unrelated refactors.
-
-When only an audit or plan is authorized, deliver implementation-ready actions rather than implying changes were made.
-
-### 7. Validate the final artifact
-
-Use the most direct available checks: crawl/fetch, rendered DOM, browser journey, accessibility tree, structured-data validation, build/tests, Search Console/Bing data, logs, field/lab performance data or content reconciliation.
-
-Do not confuse command success with artifact quality. Inspect the result users and crawlers receive.
-
-### 8. Run an adversarial pass
-
-Try to disprove the recommendation or completion claim. Check counterexamples, SERP mismatch, missing evidence, duplicate intent, unsupported claims, templated filler, edge states, mobile, accessibility, regression risk and causal alternatives.
-
-If a gate fails, correct and repeat.
-
-## Content Depth Rule
-
-There is no universal ideal page length. Word count is a diagnostic, never the definition of quality.
-
-- Do not deliver a skeletal 700-word piece for a broad or definitive job merely because every heading has a paragraph.
-- Do not pad a narrow answer to reach 2,000 words.
-- Define depth using required questions, decisions, evidence, original contribution, examples, exceptions, media/functionality, trust and next action.
-- Require a coverage matrix before drafting complete long-form work.
-- Reconcile every required unit after drafting and remove repetition.
-- If decisive first-hand evidence, data, assets or expert review are missing, do not fabricate depth. Deliver a brief, evidence request or clearly blocked draft state.
-
-A page is complete when it satisfies its purpose without material omission or filler, not when it reaches a number.
-
-## Product Organic-Growth Rule
-
-Model the chain:
-
-`eligible → visible/cited → visited → task completed → activated → converted → retained/expanded`
-
-Do not stop at traffic. For important pages, define the journey role, next best action, real value/activation event, conversion, distribution, owner and lifecycle. Demonstrate product value naturally where the product helps; do not force product mentions into unrelated topics or hide the promised answer behind signup.
-
-Use [organic-growth.md](references/organic-growth.md) for portfolio and experiment design.
-
-## Technical State Model
-
-Do not collapse these states:
-
-`discoverable → crawlable → renderable → indexable → indexed → eligible → shown/cited → clicked/referred → converted`
-
-Collect evidence for the failing transition. A `200`, sitemap entry, successful IndexNow request, valid schema or indexable directive does not prove indexation, visibility, rich results or citation.
-
-Inspect as relevant:
-
-- robots, meta robots and X-Robots-Tag;
-- status codes, redirects, canonicals, pagination, parameters and facets;
-- sitemaps, honest `lastmod`, feeds and IndexNow;
-- initial HTML, rendered DOM, hydration, resources, links and lazy loading;
-- architecture, depth, hubs, breadcrumbs, orphans and internal links;
-- duplication, internationalization, hreflang and localization;
-- Core Web Vitals with field data separated from lab diagnostics;
-- mobile parity, page experience, accessibility, security and privacy;
-- structured data aligned with visible truth and current feature support;
-- server logs, verified bot identities and WAF/CDN behavior;
-- analytics and consent needed to measure the outcome.
-
-## GEO and Agentic Search Posture
-
-- Treat Google generative Search as SEO plus current feature controls and measurement.
-- Treat Google, Bing/Copilot, ChatGPT Search and other answer engines as separate surfaces with separate controls and evidence.
-- Distinguish search crawlers, training crawlers, user-initiated agents and ad validators.
-- Verify current bot documentation, IP ranges, platform controls and propagation before changing robots or WAF rules.
-- Keep retrieval, citation, prominence, claim absorption, referral and conversion as separate outcomes.
-- Repeat representative prompts/queries and record date, market, device, surface and model/interface when known; one screenshot is not a trend.
-- Use clear headings, precise claims, evidence, useful media and self-contained passages for human comprehension and testable citability, not artificial micro-chunking.
-- Do not sell `llms.txt`, special AI schema, FAQ mass production, inauthentic mentions or keyword rewrites as guaranteed levers.
-- When agent journeys matter, validate semantic controls, labels, states, stable layouts, DOM/accessibility-tree meaning and the real transaction flow.
-
-## Structured Data Resolver
-
-Do not rely on a static schema checklist. Before recommending or implementing markup:
-
-1. Identify the consumer/search feature and current support.
-2. Verify current official requirements and restrictions.
-3. Confirm the represented content is real, visible and current.
-4. Use required and useful recommended properties only.
-5. Validate syntax and rendered values.
-6. State eligibility and policy risk without promising display or ranking.
-
-Never generate reviews, ratings, offers, prices, availability, authors, FAQs, events or credentials that do not exist visibly and verifiably.
-
-## Deliverable Standards
-
-Lead with the outcome. Use the appropriate template from [output-templates.md](references/output-templates.md), and include only evidence that supports a decision.
-
-For audits and plans, every material item needs evidence, priority, owner, dependency, action, risk, metric and validation.
-
-For public pages, deliver the complete page experience within scope: copy plus relevant metadata, links, schema, media/component requirements, CTA, accessibility and lifecycle notes. Do not hand over copy as “finished” when the task required a page and critical design/product decisions remain undefined.
-
-Distinguish `brief-ready`, `copy-complete`, `implementation-pending`, `evidence-blocked`, `review-approved` and `publish-ready`. Never call copy or a body “publish-ready”, “ready to publish” or usable “as is” while real URLs, author/reviewer, claims, rights, product facts, CTA destination, links, metadata/schema values, implementation or rendered QA remain unresolved.
-
-For implementation, report files/URLs changed and checks actually run. Never imply publication, deployment, crawl, indexation or live validation that did not occur.
-
-## Definition of Done
-
-Close only when:
-
-- the user's requested artifact or authorized change exists;
-- every material decision has evidence, an explicit assumption or a missing-data label;
-- the relevant reference gates pass;
-- intent, URL ownership and business/user outcome align;
-- content has real utility, evidence and differentiation without filler;
-- public/private language is separated;
-- technical states and platform claims are precise;
-- mobile, accessibility, media, product journey and critical states were considered in proportion to scope;
-- measurement, owner, validation and lifecycle are defined;
-- an adversarial pass no longer changes a material decision.
-
-Do not call the result complete, optimal, current or validated beyond the evidence actually obtained.
+Content readiness states are defined in [content-system.md](references/content-system.md): `brief-ready`, `copy-complete`, `implementation-pending`, `evidence-blocked`, `review-approved`, `publish-ready`. Never call a draft publish-ready while required factual inputs, real URLs, rights, reviewers, implementation or rendered QA remain unresolved. Verified local work, deployment, crawl, indexation and business impact are separate completion claims.

@@ -207,6 +207,21 @@ Adapt the contract; do not force one outline onto every page.
 
 For programmatic families, also load [programmatic-seo.md](programmatic-seo.md).
 
+### Adapt to a niche even when it is unfamiliar
+
+Combine the page family above with the relevant constraints below. Start with the actual audience's decision, vocabulary, source of record, risk of error, market and next action. If the niche is absent, derive the same five inputs from the product, customer questions, specialist material and the responsible operator. Do not copy a competitor's assumptions. When two constraints collide, resolve factual risk first.
+
+| Context | Evidence to inspect | How the content or test changes |
+|---|---|---|
+| Health, legal, personal finance or safety | Applicable jurisdiction, current authority or guideline, qualified reviewer, conflicts and limits | Specify scope and date, distinguish general education from individual advice, avoid guarantees and inferred diagnoses. Hold consequential unsupported claims for review. Protect private details. |
+| Local service or appointment | Actual office vs service area, availability, eligibility, staff, visit process, local proof | Verify address and coverage separately. Help readers decide whom to contact and how. Do not imply a branch in every town served. |
+| Retail, Shopify or marketplace | Product and variant records, stock, price, locale, policy, returns, real customer questions | Use buyer attributes and units. Test selected variant, filters, stock states and checkout handoff. Keep feed, schema and visible offer consistent. |
+| Specialist B2B or industrial | Spec sheets, compatibility, standards, procurement constraints and use conditions | Distinguish specifier, buyer and operator. Give comparable units, limits and a qualified quotation path. Never imply unverified certification. |
+| SaaS, integrations or developer docs | Actual version, permissions, plan, test account or docs, errors and support cases | Use exact UI labels, reproducible example, expected output, limits and recovery. Avoid assumed features or made-up API fields. |
+| Editorial, affiliate or news | Original records, first-hand method, alternative explanations, sponsorship, publication and correction history | Separate facts, interpretation and commercial interest. Add byline and provenance. Correct stale claims and date only real updates. |
+| Education, DIY or hobby | Learner level, materials, examples, outcome and common mistakes | Teach prerequisites, plain-language terms, repeatable steps, sample result and self-check. Adapt examples and units locally. |
+| Multilingual or multi-market | Market-specific queries, native copy, local pricing, units, availability and policies | Localize the answer, links and metadata as well as wording. Validate the switcher and alternates. Do not promise equivalent inventory in every country. |
+
 ## 7. Content Design, Media and Accessibility
 
 Design the page, not only the prose.
@@ -221,6 +236,12 @@ Design the page, not only the prose.
 - Keep critical answers, price, limitations and proof visible; use accordions only for optional detail.
 - Give interactive controls semantic elements, accessible names, visible focus and clear state changes.
 - Keep the mobile page equivalent in content and task completion.
+
+For long-form articles, plan the reading experience before drafting. Put checklists, ordered steps, comparisons and examples in the format that makes the task easiest to scan; author selective emphasis on decisions, rather than relying on automatic keyword highlighting. Inspect paragraph density, line length and the full article on a narrow screen, not just its hero.
+
+If contextual images are requested or useful, place each figure beside the section it supports, with descriptive alt text, dimensions and provenance/caption. A cover image alone does not satisfy a request for images within the body. Check that the CMS preserves these fields and the deployed renderer produces actual figures; Markdown or JSON presence alone is not proof. Avoid duplicating the same photo above and inside the article merely to increase the image count.
+
+Project-specific requests for lists, emphasis, inline media or a word range belong in that project's contract. Do not convert them into universal Google requirements, mandatory format quotas or claims that plain prose is penalized.
 
 Every media asset must have a declared job: explain, demonstrate, compare, orient, prove, reduce uncertainty or enable action. Record:
 
@@ -237,11 +258,15 @@ When agent journeys matter, inspect the rendered page, DOM and accessibility tre
 
 ## 8. Drafting and Revision Workflow
 
+Use [the editorial workflow](editorial-workflow.md) to resolve query language and execute the final editing pass. Use [the answer test](answers.md) when a passage may be read independently.
+
+### All projects
+
 1. Admit or reject the page.
 2. Inspect existing assets, URLs, metrics and product truth.
 3. Observe current SERPs and query variants for intent and format, not for content cloning.
 4. Build the source packet, claim ledger, information delta and coverage matrix.
-5. Approve the content, design, product and measurement contract.
+5. Resolve the content, design, product and measurement contract within existing authorization. Seek review only for unresolved decisions that materially require the user or an accountable expert; do not create an extra approval step for routine drafting.
 6. Draft from the contract; do not draft from a keyword list alone.
 7. Fact-check and reconcile claims with sources.
 8. Run reverse-outline, second-search, specificity and deletion tests.
@@ -276,4 +301,4 @@ A public page is ready only when:
 - internal links and distribution have owners;
 - analytics distinguish discovery, task success, activation and business outcomes;
 - lifecycle ownership and update triggers exist;
-- all gates in [qa-gates.md](qa-gates.md) pass.
+- all applicable gates in [qa-gates.md](qa-gates.md) pass.

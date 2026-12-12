@@ -58,9 +58,17 @@ Use these templates to deliver clear and actionable work.
 - Logs:
 - Limitations:
 
+## Coverage
+| Area | State: reviewed/partial/unavailable/not applicable | URLs/templates and examined count | Method and date | Limit |
+|---|---|---|---|---|
+
+## Missing Data
+| Missing input | Decision it prevents | How to obtain it | Owner or owner-to-assign | Priority |
+|---|---|---|---|---|
+
 ## Technical Diagnosis
-| Priority | Area | Evidence | Evidence Label | Affected URLs | Action | Impact | Effort | Risk | Validation |
-|---|---|---|---|---|---|---|---|---|---|
+| Priority | Area | Evidence | Evidence Label | Affected URLs | Action | Owner | Impact | Effort | Risk | Validation |
+|---|---|---|---|---|---|---|---|---|---|---|
 
 ## Content Diagnosis
 | Priority | URL/Cluster | Problem/Opportunity | Evidence | Evidence Label | Action | Metric |
@@ -73,6 +81,10 @@ Use these templates to deliver clear and actionable work.
 ## GEO / AI Search
 | Priority | Area | Evidence | Evidence Label | Action | Metric |
 |---|---|---|---|---|---|
+
+## Measurement, Journey and Experience
+| URL/segment | Tracking or user friction | Evidence/limit | Action | Owner | Qualified business metric | Validation |
+|---|---|---|---|---|---|---|
 
 ## Roadmap
 | Priority | Action | Owner | Dependencies | Time | Leading Indicator | Business Metric |
@@ -108,8 +120,10 @@ Use these templates to deliver clear and actionable work.
 - Secondary intents:
 - What this must solve:
 - What this should not cover:
+- Search language source, date and confidence:
 - Main query/entity:
-- Variants and related entities:
+- Reader vocabulary, variants, related entities and distinctions:
+- Query → reader decision → URL → passage and proof:
 - Required questions and decisions:
 
 ## SERP and Competition
@@ -172,8 +186,8 @@ Use these templates to deliver clear and actionable work.
 - Guardrails:
 
 ## Linking and Distribution
-- Incoming internal links:
-- Outgoing internal links:
+- Incoming internal links (source, placement, anchor and status):
+- Outgoing internal links (in-body sentence, anchor and verified destination):
 - External sources and anchors:
 - Hub/navigation/sitemap placement:
 - External channels/assets:
@@ -198,7 +212,7 @@ Use these templates to deliver clear and actionable work.
 - Second-search gaps:
 - Filler/deletion result:
 - Render/technical validation:
-- Publication state: draft | review | approved
+- Readiness: brief-ready | copy-complete | implementation-pending | evidence-blocked | review-approved | publish-ready
 ```
 
 ## URL Optimization
@@ -220,7 +234,7 @@ Intent:
 | FAQs | | | |
 | Internal links | | | |
 | Schema | | | |
-| GEO blocks | | | |
+| Answer and evidence | | | |
 
 ## Priority Changes
 1.
@@ -251,7 +265,7 @@ Intent:
 ## Competitive Analysis
 
 ```markdown
-| Competitor | URL | Intent | What They Do Well | What They Do Poorly | Exploitable Gap | Action to Beat It | Priority |
+| Competitor type: business/organic/AI source | URL | Query/prompt and market/date | Intent | Observed strength | Observed gap | Our supported contribution | Priority |
 |---|---|---|---|---|---|---|---|
 ```
 

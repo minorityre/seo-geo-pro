@@ -21,3 +21,17 @@ def test_public_copy_guard_flags_internal_language(tmp_path: Path):
 
     assert errors == []
     assert len(findings) == 2
+
+
+def test_public_copy_guard_finds_spanish_and_catalan_internal_notes(tmp_path: Path):
+    page = tmp_path / "post.md"
+    page.write_text("Nota SEO interna: keyword objetivo. Nota interna de SEO: paraula clau objectiu.", encoding="utf-8")
+    findings, errors = run([str(page)])
+    assert not errors
+    assert len(findings) == 4
+
+
+def test_public_copy_guard_ignores_ordinary_customer_language(tmp_path: Path):
+    page = tmp_path / "post.md"
+    page.write_text("Busca por palabra clave. La paraula clau és a l’etiqueta.", encoding="utf-8")
+    assert run([str(page)]) == ([], [])

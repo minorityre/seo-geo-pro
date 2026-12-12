@@ -21,6 +21,8 @@
 
 **SEO/GEO Pro is a senior, evidence-first SEO, generative-search and product organic-growth skill for [OpenAI Codex](https://openai.com/codex/).** It helps Codex audit websites, plan and build complete page experiences, diagnose technical SEO issues, connect search discovery to product value, improve AI-search citability, and keep public copy clean before publishing.
 
+**Version 4.0** adds [editorial and keyword workflows](references/editorial-workflow.md), [answer quality and citation measurement](references/answers.md), and an [offline article body check](references/qa-gates.md#article-body-check).
+
 It is built for operators who want the judgment of a senior SEO strategist inside an agent workflow: official-source discipline, clear evidence labels, business prioritization, migration awareness, public-copy QA, and small executable helpers for safer URL inspection.
 
 ## Table of Contents

@@ -1,4 +1,4 @@
 interface:
-  display_name: "SEO/GEO Pro"
-  short_description: "Senior SEO/GEO and product organic growth"
-  default_prompt: "Use $seo-geo-pro to audit or build this SEO/GEO work with live evidence, a complete content and page contract, product-growth thinking, and publication QA."
+  display_name: "SEO · GEO · AEO Pro"
+  short_description: "SEO, GEO y AEO para contenidos, webs y auditorías"
+  default_prompt: "Usa $seo-geo-pro para adaptar este trabajo al nicho, las búsquedas y el lector, y verificar el resultado final."
