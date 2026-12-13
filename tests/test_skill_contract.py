@@ -57,3 +57,11 @@ def test_agent_metadata_invokes_the_skill_explicitly() -> None:
     assert short_description
     assert 25 <= len(short_description.group(1)) <= 64
     assert "$seo-geo-pro" in metadata
+
+
+def test_portable_skill_header_fits_claude_upload_limits() -> None:
+    header = read("SKILL.md").split("---", 2)[1]
+    name = re.search(r"^name: (.+)$", header, re.M)
+    description = re.search(r'^description: "(.+)"$', header, re.M)
+    assert name and name.group(1) == "seo-geo-pro"
+    assert description and len(description.group(1)) <= 200

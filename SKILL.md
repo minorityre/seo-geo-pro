@@ -1,6 +1,6 @@
 ---
 name: seo-geo-pro
-description: "Lead SEO, GEO and AEO for a site or a specific task. Use for organic growth strategy, prioritization, new sites, audits, traffic loss, migrations, international and technical SEO, competitors, links, Search Console, conversion, AI citations and answers. Also use for keyword research, web copy, blog posts, artículos, fichas, categorías and landings."
+description: "SEO, GEO and AEO for websites. Use for strategy, technical audits, traffic drops, migrations, Search Console, competitors, keywords, local SEO, ecommerce, blog posts, web copy and AI citations."
 ---
 
 # SEO · GEO · AEO Pro
@@ -16,7 +16,9 @@ Match the mandate, market and business. Use the user's language for discussion a
 
 ## Choose a route
 
-Resolve files relative to this skill. Load the indicated references for the actual task. Read only the relevant sections of long playbooks. Combine routes when their risks overlap, e.g. a medical city page needs local evidence, high-stakes review and admission checks.
+Resolve references and scripts from the directory containing this SKILL.md, including when the project is elsewhere. Load only the references and sections relevant to the task. Combine routes when risks overlap, e.g. a medical city page needs local evidence, high-stakes review and admission checks.
+
+Use the tools and data available in this session. In a hosted chat, work from uploaded exports, captures and documents when site access, a browser or Python is unavailable. Check which evidence is actually available before asking. State any resulting limits on conclusions. Run authorized checks directly wherever possible.
 
 | Request | Read | Outcome |
 |---|---|---|

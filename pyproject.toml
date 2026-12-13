@@ -1,6 +1,6 @@
 [project]
 name = "seo-geo-pro"
-version = "5.0.0"
+version = "5.0.1"
 description = "SEO, GEO and AEO project strategy, technical diagnostics, migration checks, content and growth measurement."
 readme = "README.md"
 requires-python = ">=3.10"

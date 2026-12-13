@@ -1,7 +1,8 @@
-# SEO/GEO Pro: Codex Skill for Search and AI Visibility
+# SEO · GEO · AEO Pro for Claude and Codex
 
 [![CI](https://github.com/minorityre/seo-geo-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/minorityre/seo-geo-pro/actions/workflows/ci.yml)
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-0099ff)](SKILL.md)
+[![Claude Skill](https://img.shields.io/badge/Claude-Skill-C96442)](#claude-code)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![SEO/GEO](https://img.shields.io/badge/SEO%2FGEO-Pro-14B8A6)](references/task-playbooks.md)
@@ -15,10 +16,10 @@
   ███████║███████╗╚██████╔╝    ╚██████╔╝███████╗╚██████╔╝    ██║     ██║  ██║╚██████╔╝
   ╚══════╝╚══════╝ ╚═════╝      ╚═════╝ ╚══════╝ ╚═════╝     ╚═╝     ╚═╝  ╚═╝ ╚═════╝
 
-              The evidence-first SEO/GEO layer for Codex agents
+                   Search and AI visibility for Claude and Codex
 ```
 
-**SEO/GEO Pro is a senior, evidence-first SEO, generative-search and product organic-growth skill for [OpenAI Codex](https://openai.com/codex/).** It helps Codex audit websites, plan and build complete page experiences, diagnose technical SEO issues, connect search discovery to product value, improve AI-search citability, and keep public copy clean before publishing.
+**SEO/GEO Pro is a shared skill for Claude Code, Claude web, Cowork and OpenAI Codex.** Use it to prioritize organic growth, audit a site, diagnose traffic loss, review migrations, write content and check how AI answers cite a source.
 
 **Version 5.0** adds [project strategy and resource allocation](references/project-direction.md), [competitor and authority research](references/competitive-intelligence.md), [technical operations](references/technical-operations.md) and [offline migration and search performance checks](references/offline-checks.md).
 
@@ -50,7 +51,7 @@ It is built for operators who want the judgment of a senior SEO strategist insid
 
 ## Who This Is For
 
-**SEO consultants and agencies.** Use Codex as a senior second brain for audits, briefs, migration QA, content plans and client-ready prioritization without shipping generic checklists.
+**SEO consultants and agencies.** Use the skill for audits, briefs, migration QA, content plans and client-ready prioritization.
 
 **Founders and builders.** If you are shipping SaaS, ecommerce, marketplaces, directories or local-service sites, SEO/GEO Pro helps turn product context into organic growth work that engineers and writers can actually implement.
 
@@ -60,7 +61,7 @@ It is built for operators who want the judgment of a senior SEO strategist insid
 
 ## Why SEO/GEO Pro
 
-- **Built for Codex.** This is not a Claude Code port with changed wording. It is packaged as a Codex skill with a direct `SKILL.md`, references, agent metadata and local helper scripts.
+- **Shared instructions.** Claude and Codex use the same `SKILL.md`, references and helper scripts. Codex also reads its UI metadata in `agents/openai.yaml`.
 - **Evidence-first recommendations.** Findings are labeled as `Confirmed`, `Probable`, `Hypothesis`, `Experimental` or `Missing data`, so the reader knows what is proven and what still needs validation.
 - **SEO and GEO together.** AI Overviews, AI Mode, Copilot and ChatGPT Search are treated as search surfaces built on discoverability, clarity, trust, citations, entities and technical accessibility, not as a magic replacement for SEO.
 - **Falsifiable, not promotional.** Important recommendations should include the observation, dependency, failure check, leading indicator and business metric.
@@ -73,7 +74,33 @@ It is built for operators who want the judgment of a senior SEO strategist insid
 
 ## Installation
 
-### Recommended: Skills CLI
+### Claude Code
+
+For a new personal installation, clone the repository into the [personal skills folder](https://code.claude.com/docs/en/skills). On Windows PowerShell, run
+
+```powershell
+git clone https://github.com/minorityre/seo-geo-pro.git "$HOME\.claude\skills\seo-geo-pro"
+```
+
+On macOS or Linux, run
+
+```bash
+git clone https://github.com/minorityre/seo-geo-pro.git ~/.claude/skills/seo-geo-pro
+```
+
+For a project-only installation, use `.claude/skills/seo-geo-pro` inside the project. To update a clean Git installation, run `git pull --ff-only` from that skill folder. In a regular Claude Code session, type `/seo-geo-pro` followed by the request.
+
+### Claude web and Cowork
+
+Create the upload file from a repository checkout. Run this command from the root of the checkout to package the committed instructions, references and helpers under one correctly named folder.
+
+```bash
+git archive --format=zip --prefix=seo-geo-pro/ --output=../seo-geo-pro.zip HEAD SKILL.md references scripts requirements.txt LICENSE
+```
+
+In Claude, open **Plugins → Add → Upload plugin**, select the ZIP and check that the skill is enabled. In the Customize layout, use **Customize → Skills → + → Create skill → Upload a skill**. Enable code execution and file creation where required. Start a new conversation and ask Claude to use `seo-geo-pro`. Account skills also apply to Cowork. See [Anthropic's upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [Claude Code skill locations](https://code.claude.com/docs/en/skills).
+
+### Codex and Skills CLI
 
 The `npx skills add` CLI scans this repository and installs the `seo-geo-pro` skill directly.
 
@@ -93,7 +120,7 @@ To list the available skills in the repo before installing:
 npx skills add https://github.com/minorityre/seo-geo-pro --list
 ```
 
-### Manual Install
+### Manual Codex installation
 
 Use this only if you prefer not to use the skills CLI. Clone the repository and copy it into your Codex skills directory.
 
@@ -131,10 +158,10 @@ playwright install chromium
 
 ## Quick Start
 
-Start with a project decision or a specific task.
+Invoke `/seo-geo-pro` in Claude Code or `$seo-geo-pro` in Codex. In a Claude chat, mention the skill by name.
 
 ```text
-Use $seo-geo-pro to take charge of organic growth. Inspect our current markets, offer, site and results. Choose the most valuable next action within our capacity, explain the tradeoff and define how we will verify it.
+Use seo-geo-pro to take charge of organic growth. Inspect our current markets, offer, site and results. Choose the most valuable next action within our capacity, explain the tradeoff and define how we will verify it.
 ```
 
 ```text
@@ -237,7 +264,7 @@ SEO/GEO Pro does not require slash commands. These prompt patterns work well:
 | Public-copy QA | Manual | Manual | Usually absent | Built in |
 | Best use | Deep expert review | Full service | Large-scale crawling/data | Agent-led strategy, QA and implementation planning |
 
-SEO/GEO Pro does **not** replace Screaming Frog, Ahrefs, Semrush, Sistrix, Search Console or Bing Webmaster Tools. It helps Codex interpret evidence, prioritize action and produce implementation-ready outputs.
+Claude and Codex can use available reports from Screaming Frog, Ahrefs, Semrush, Sistrix, Search Console or Bing Webmaster Tools to prioritize action.
 
 ## Use Cases
 
@@ -312,7 +339,7 @@ seo-geo-pro/
     openai.yaml
 ```
 
-The main skill stays compact enough for Codex to load quickly. Deep guidance lives in references and is loaded only when the task needs it.
+The entry point links to the guidance for each task. Claude and Codex load the relevant references as needed.
 
 ## Methodology
 
@@ -339,7 +366,7 @@ Evidence labels:
 
 ## Requirements
 
-- Codex with local skill support.
+- Claude Code, a Claude account with custom skills enabled, or Codex with skill support.
 - Python 3.10+ for helper scripts.
 - Optional Playwright Chromium for rendered checks.
 
@@ -429,9 +456,9 @@ The guard flags internal SEO language such as `SEO ownership`, `cannibalization`
 
 ## FAQ
 
-### Is SEO/GEO Pro only for Codex?
+### How can I check that Claude loaded the skill?
 
-It is written for Codex first. The Markdown instructions can be adapted elsewhere, but the packaging and examples assume Codex skills.
+Look for `/seo-geo-pro` in the Claude Code command menu. In Claude web, check that the skill is enabled in your account. Try a request with an attached report and ask which skill and evidence informed the recommendation.
 
 ### Does this optimize for AI Overviews and ChatGPT Search?
 
@@ -447,11 +474,11 @@ It can mention `llms.txt` as low-cost optionality, especially for developer docu
 
 ### Can it run a complete site crawl?
 
-Not by itself. It includes small helpers for safe URL fetches, parsing and rendering. For full crawling, use a dedicated crawler and give Codex the export.
+The helpers support scoped URL fetches, parsing and rendering. For a full crawl, provide an export from a dedicated crawler.
 
 ### Is it safe to use on private projects?
 
-The scripts include SSRF-oriented URL validation, but you still control what data you pass to Codex and what you commit. Do not publish private exports, credentials or customer data.
+Review data before sharing it with an assistant or committing it. Keep private exports, credentials and customer records in the project's approved workspace.
 
 ## Contributing
 
